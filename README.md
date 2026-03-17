@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vector Database & AI Similarity Demo
 
 A educational repository designed to help developers understand the core concepts behind vectors, similarity metrics, and vector databases like ChromaDB.
@@ -73,3 +74,6 @@ python3 4_chromadb_demo.py
 - **Embeddings**: Turning complex data (like text) into vectors using AI models.
 - **Cosine Similarity**: Measuring the angle between vectors to find similarity.
 - **Vector Databases**: Specialized databases optimized for storing and searching through billions of vectors.
+=======
+# Vector_Project
+>>>>>>> ff4ce39e27859c3d5afc1d033a8cb51f26c92374
